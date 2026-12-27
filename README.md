@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Manishita Biswas, backend-focused software engineer" />
+<img src="./header-v2.svg" width="100%" alt="Manishita Biswas, backend-focused software engineer" />
 
 <br/>
 
