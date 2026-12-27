@@ -4,7 +4,7 @@
 
 <br/>
 
-** B.Tech ECE, University of Calcutta ·  Open to full-time software engineering roles**
+**B.Tech ECE, University of Calcutta ·  Open to full-time software engineering roles**
 
 <br/>
 
