@@ -4,7 +4,7 @@
 
 <br/>
 
-**🎓 B.Tech ECE, University of Calcutta · 💼 Open to full-time software engineering roles**
+** B.Tech ECE, University of Calcutta ·  Open to full-time software engineering roles**
 
 <br/>
 
@@ -17,13 +17,13 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏋️ FitNovaAI
+###  FitNovaAI
 **AI-powered fitness platform**
 
 Three microservices (User, Activity, AI) with RabbitMQ messaging, Eureka service discovery and the Gemini API with a custom fallback layer.
@@ -33,7 +33,7 @@ Three microservices (User, Activity, AI) with RabbitMQ messaging, Eureka service
 </td>
 <td width="50%" valign="top">
 
-### 🌧️ Raindrop Size Distribution Analysis
+###  Raindrop Size Distribution Analysis
 **Tropical rainfall ML**
 
 Python pipeline processing 300K+ disdrometer data points, with physics-based rainfall intensity, feature engineering and a Random Forest regressor (R² = 0.9995).
@@ -44,33 +44,33 @@ Python pipeline processing 300K+ disdrometer data points, with physics-based rai
 </tr>
 </table>
 
-## 💻 Experience
+## Experience
 
-### ⚙️ Freelance Backend Developer · Remote
+### Freelance Backend Developer · Remote
 - Engineered 10+ production REST APIs in Java and Spring Boot, following OOP and SOLID principles, and owned features from architecture to deployment
 - Cut API response time by 30% through complexity analysis, SQL query optimization and Hazelcast distributed caching
 - Resolved production reliability issues independently and handled edge cases in PostgreSQL + JPA schemas
 - Worked with high autonomy in Agile sprints
 
-### 🚆 Summer Trainee · Eastern Railway, Kolkata
+###  Summer Trainee · Eastern Railway, Kolkata
 - Debugged and validated interlocking route logic on live production systems using Invensys Rail software
 - Improved failure detection and reliability workflows with cross-functional engineering teams
 
-## 🧰 Toolbox
+## Toolbox
 
 | | |
 |:--|:--|
-| **🔤 Languages** | Java · SQL · Python · JavaScript (ES6+) |
-| **⚙️ Backend & APIs** | Spring Boot · REST APIs · Microservices · RabbitMQ · Event-Driven Architecture · System Design |
-| **🗄️ Databases (SQL / NoSQL)** | MySQL · PostgreSQL · MongoDB · JPA · SQL Query Optimization |
-| **☁️ Tools & Cloud** | Linux/Unix CLI · Git · Maven · JUnit · AWS · Docker · CI/CD |
-| **🌐 Web & Data** | React.js · Next.js · HTML5 · CSS3 · Tailwind CSS · NumPy · Pandas · scikit-learn |
-| **🧠 Concepts** | DSA · OOP · Complexity Analysis · SOLID · Clean Code · Debugging & Reliability |
+| **Languages** | Java · SQL · Python · JavaScript (ES6+) |
+| **Backend & APIs** | Spring Boot · REST APIs · Microservices · RabbitMQ · Event-Driven Architecture · System Design |
+| **Databases (SQL / NoSQL)** | MySQL · PostgreSQL · MongoDB · JPA · SQL Query Optimization |
+| **Tools & Cloud** | Linux/Unix CLI · Git · Maven · JUnit · AWS · Docker · CI/CD |
+| **Web & Data** | React.js · Next.js · HTML5 · CSS3 · Tailwind CSS · NumPy · Pandas · scikit-learn |
+| **Concepts** | DSA · OOP · Complexity Analysis · SOLID · Clean Code · Debugging & Reliability |
 
 ---
 
 <div align="center">
 
-🏅 **AWS Certified Cloud Practitioner** &nbsp;·&nbsp; 🔥 **230+ LeetCode problems solved**
+ **AWS Certified Cloud Practitioner** &nbsp;·&nbsp;  **230+ LeetCode problems solved**
 
 </div>
